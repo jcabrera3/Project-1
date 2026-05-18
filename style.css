@@ -1,0 +1,163 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Inter:wght@300;400;600&display=swap');
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #f4f6f5;
+  /* Very light subtle green/gray, like marble */
+  color: #1a2a22;
+  /* Dark regal green for text */
+}
+
+/* Elegant Naboo Navbar */
+.navbar {
+  background-color: #ffffff !important;
+  box-shadow: 0 4px 12px rgba(13, 59, 38, 0.08);
+  /* Green tinted shadow */
+  border-bottom: 2px solid #d4af37;
+  /* Gold trim */
+}
+
+.navbar-brand {
+  font-family: 'Cinzel', serif;
+  font-weight: 700;
+  color: #0d3b26 !important;
+  /* Deep Naboo Green */
+  letter-spacing: 1px;
+}
+
+.nav-link {
+  font-weight: 600;
+  color: #1a2a22 !important;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #d4af37 !important;
+  /* Gold on hover */
+}
+
+/* Regal Jumbotron */
+.jumbotron {
+  background: linear-gradient(135deg, #ffffff 0%, #f4f8f6 100%);
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(13, 59, 38, 0.06);
+  padding: 5rem 3rem;
+  margin-bottom: 3rem;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Subtle glow at the top for a sci-fi touch */
+.jumbotron::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #d4af37, #0d3b26);
+}
+
+.display-4,
+h2,
+h3,
+h4,
+h5,
+.card-title {
+  font-family: 'Cinzel', serif;
+  color: #0d3b26;
+  font-weight: 600;
+}
+
+/* Clean Cards */
+.card {
+  border: 1px solid rgba(13, 59, 38, 0.08);
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, .03);
+  transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.3s ease, border-color 0.3s ease;
+  background: #ffffff;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(13, 59, 38, 0.12);
+  border-color: #d4af37;
+}
+
+.text-muted {
+  color: #5d7568 !important;
+  /* Muted green */
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: #0d3b26;
+  border-color: #0d3b26;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  box-shadow: 0 4px 10px rgba(13, 59, 38, 0.2);
+  transition: all 0.3s ease;
+  border-radius: 6px;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: #165e3d;
+  border-color: #165e3d;
+  box-shadow: 0 6px 14px rgba(13, 59, 38, 0.3);
+  transform: translateY(-2px);
+}
+
+.btn-outline-primary {
+  color: #0d3b26;
+  border-color: #0d3b26;
+  font-weight: 600;
+}
+
+.btn-outline-primary:hover {
+  background-color: #0d3b26;
+  border-color: #0d3b26;
+  color: #ffffff;
+}
+
+.btn-outline-dark {
+  color: #0d3b26;
+  border-color: #0d3b26;
+}
+
+.btn-outline-dark:hover {
+  background-color: #0d3b26;
+  color: #ffffff;
+}
+
+/* Form inputs */
+.form-control {
+  border-radius: 6px;
+  border: 1px solid rgba(13, 59, 38, 0.2);
+}
+
+.form-control:focus {
+  border-color: #d4af37;
+  box-shadow: 0 0 0 0.2rem rgba(212, 175, 55, 0.25);
+}
+
+.login-container {
+  max-width: 420px;
+  margin: 5rem auto;
+  background: #ffffff;
+  padding: 3rem 2.5rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(13, 59, 38, 0.08);
+  border-top: 4px solid #d4af37;
+}
+
+.product-image {
+  max-width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+}
+
+hr {
+  border-top: 1px solid rgba(13, 59, 38, 0.1);
+}
